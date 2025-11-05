@@ -61,3 +61,5 @@ While the above approach might seem like a computationally intensive one, it is 
 
 On a similar note, this is also why SQLite is used as a database engine instead of an external database source like MySQL or Postgres.
 
+
+If there's something I'd like to add if given time, I'd add proper client management - the ability for clients to manage appointments and keep track of their previous appointments, including their prescription as prescribed by the doctor.
